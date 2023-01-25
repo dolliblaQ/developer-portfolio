@@ -45,3 +45,5 @@
 - Fixed menu toggle on mobile devices
 - Fixed z-index / scrolling issue with mobile menu
 - Mobile menu now closes once a nav element is hit
+
+# updated 2023-01-25T00:30:16
